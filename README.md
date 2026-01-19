@@ -136,10 +136,6 @@ This theme uses icons from [Flowbite Icons](https://flowbite.com/icons/) which a
 
 This theme was developed with assistance from AI tools. All code has been reviewed and tested to ensure quality and correctness.
 
-## License
-
-Released under MIT License - Copyright [Mark Wolfe](https://www.wolfe.id.au).
-
 ## Support
 
 For issues, feature requests, or contributions, visit the [GitHub repository](https://github.com/markw/hugo-shellish).
